@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "template": "ihp",
+  "pdk": "ihp-sg13cmos5l",
+  "createdFrom": {
+    "repository": "https://github.com/TinyTapeout/ttihp-verilog-template",
+    "commit": "1b6c4c79c9f29510ba8bfe4a61c7dfcc9f202063",
+    "shuttle": "ttihp27a"
+  },
+  "createdAt": "2026-11-26T23:51:51.311Z",
+  "baseline": {
+    "src": "d93f119f31aa1369"
+  }
+}
