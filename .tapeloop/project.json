@@ -10,5 +10,65 @@
   "createdAt": "2026-11-26T23:51:51.311Z",
   "baseline": {
     "src": "d93f119f31aa1369"
-  }
+  },
+  "art": [
+    {
+      "cell": "tt_um_starhopp3r_ihp_counter_art",
+      "instance": "art_0",
+      "image": {
+        "name": "tapeloop-ci-fixture.png",
+        "sha256": "ea124eaefbb45f8f8858e5290d352e058c671de6cab81fbe56fb6a0a3f27d4eb"
+      },
+      "conversion": {
+        "threshold": 128,
+        "invert": false,
+        "dither": true,
+        "square": 0.24,
+        "halftone": "clustered",
+        "style": "shaded"
+      },
+      "placement": {
+        "x": 26.52,
+        "y": 0.87,
+        "columns": 621,
+        "angle": 0,
+        "fit": "whole"
+      },
+      "pillow": "13.0.0",
+      "applied": "2026-11-30T04:13:27.236Z",
+      "files": [
+        {
+          "path": "macros/tt_um_starhopp3r_ihp_counter_art.gds",
+          "sha256": "2a7b900c0f03def821509439c678bcce257d92e7a49a3b337793649d6ecad8ff"
+        },
+        {
+          "path": "macros/tt_um_starhopp3r_ihp_counter_art.lef",
+          "sha256": "a5e04ecb85c0e8dc2512ad90169be4423631be490ddb3cf3ac8a25bf3033f903"
+        },
+        {
+          "path": "test/tt_um_starhopp3r_ihp_counter_art_blackbox.v",
+          "sha256": "2cc9966ef8e4e71d81edba8a13eb41a3166b32c652b7558255354063f625c1b1"
+        }
+      ],
+      "insertions": [
+        {
+          "path": "src/config.json",
+          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_ihp_counter_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [26.52, 0.87],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_ihp_counter_art\"],\n\n"
+        },
+        {
+          "path": "src/project.v",
+          "text": "// Silicon art, added by TapeLoop's /chip-art: the art's macro, which has no logic.\n(* blackbox *) (* keep *)\nmodule tt_um_starhopp3r_ihp_counter_art ();\nendmodule\n\n"
+        },
+        {
+          "path": "src/project.v",
+          "text": "\n    // Silicon art, added by TapeLoop's /chip-art.\n    (* keep *)\n    tt_um_starhopp3r_ihp_counter_art art_0 ();\n"
+        },
+        {
+          "path": "test/Makefile",
+          "text": "VERILOG_SOURCES += $(PWD)/tt_um_starhopp3r_ihp_counter_art_blackbox.v\n"
+        }
+      ],
+      "manual": []
+    }
+  ]
 }

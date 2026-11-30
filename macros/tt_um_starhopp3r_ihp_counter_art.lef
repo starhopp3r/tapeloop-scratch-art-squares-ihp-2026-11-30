@@ -15,7 +15,7 @@ MACRO tt_um_starhopp3r_ihp_counter_art
   SYMMETRY X Y ;
   OBS
     LAYER Metal4 ;
-      RECT 5.520 13.920 33.840 133.680 ;
+      RECT 5.520 13.920 33.840 133.440 ;
       RECT 42.960 13.920 83.760 137.280 ;
       RECT 93.120 12.480 133.680 137.520 ;
   END
