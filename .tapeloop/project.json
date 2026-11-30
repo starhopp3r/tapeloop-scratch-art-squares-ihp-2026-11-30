@@ -16,34 +16,37 @@
       "cell": "tt_um_starhopp3r_ihp_counter_art",
       "instance": "art_0",
       "image": {
-        "name": "tapeloop-ci-fixture.png",
-        "sha256": "ea124eaefbb45f8f8858e5290d352e058c671de6cab81fbe56fb6a0a3f27d4eb"
+        "name": "pixel-64x40.png",
+        "sha256": "4ebd66cc4b9dadcd0dd23682570071e5b3837f393289838f02035d4b9bf4e360"
       },
       "conversion": {
         "threshold": 128,
         "invert": false,
-        "dither": true,
+        "dither": false,
         "square": 0.24,
         "halftone": "clustered",
-        "style": "shaded"
+        "style": "brightness",
+        "pixel": {
+          "block": 1
+        }
       },
       "placement": {
-        "x": 26.52,
-        "y": 0.87,
-        "columns": 621,
+        "x": 32.25,
+        "y": 70.59,
+        "columns": 64,
         "angle": 0,
-        "fit": "whole"
+        "fit": "gap"
       },
       "pillow": "13.0.0",
-      "applied": "2026-11-30T04:13:27.236Z",
+      "applied": "2026-11-30T04:13:39.960Z",
       "files": [
         {
           "path": "macros/tt_um_starhopp3r_ihp_counter_art.gds",
-          "sha256": "2a7b900c0f03def821509439c678bcce257d92e7a49a3b337793649d6ecad8ff"
+          "sha256": "55a1d2c5f3630f125143348ae5165ef135144e310b520d8c138642a3dece1739"
         },
         {
           "path": "macros/tt_um_starhopp3r_ihp_counter_art.lef",
-          "sha256": "a5e04ecb85c0e8dc2512ad90169be4423631be490ddb3cf3ac8a25bf3033f903"
+          "sha256": "a9c77185715a8823b40d5bf2039a7365ac296c63fffc42822d68eda0cdd97e55"
         },
         {
           "path": "test/tt_um_starhopp3r_ihp_counter_art_blackbox.v",
@@ -53,7 +56,7 @@
       "insertions": [
         {
           "path": "src/config.json",
-          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_ihp_counter_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [26.52, 0.87],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_ihp_counter_art\"],\n\n"
+          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_ihp_counter_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [32.25, 70.59],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_ihp_counter_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_ihp_counter_art\"],\n\n"
         },
         {
           "path": "src/project.v",
