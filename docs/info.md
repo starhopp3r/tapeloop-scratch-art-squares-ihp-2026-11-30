@@ -9,12 +9,14 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+An 8-bit counter. While `enable` (`ui[0]`) is high, the count on `uo[7:0]` (COUNT0 to COUNT7, COUNT0 the least significant bit) advances by one on every rising clock edge and wraps from 255 to 0; while it is low, the count holds. Reset clears it to 0.
+
+The design also carries silicon art: a cover cell on Metal4 with no connections, placed over the free space by TapeLoop's /chip-art.
 
 ## How to test
 
-Explain how to use your project
+Set a slow clock (for example 1 Hz), hold reset low through a rising edge, then release it: the output LEDs show 0. Set `ui[0]` high and the LEDs count up in binary, once per clock; set it low and they hold.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None. Use the demo board's input switches and output LEDs.
